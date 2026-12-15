@@ -14,7 +14,7 @@ Linkerbot is a global leader in dexterous hands on a mission to **"create everyt
 [![Website](https://img.shields.io/badge/Website-linkerbot.cn-2090F8?style=flat&logo=googlechrome&logoColor=white)](https://www.linkerbot.cn)
 [![Docs](https://img.shields.io/badge/Docs-Developer%20Center-2090F8?style=flat&logo=readthedocs&logoColor=white)](https://www.linkerbot.cn/faq/overview)
 [![Email](https://img.shields.io/badge/Email-helloworld@linkerbot.cn-c14438?style=flat&logo=gmail&logoColor=white)](mailto:helloworld@linkerbot.cn)
-<a href="https://github.com/Linkerbot-Evolabs-org">
+<a href="https://github.com/linkerbot-org">
 <img src="https://badges.strrl.dev/years/Linkerbot-Evolabs-org?style=flat-square&logo=github">
 </a>
 <a href="https://github.com/Linkerbot-Evolabs-org?tab=repositories">

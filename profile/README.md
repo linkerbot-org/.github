@@ -7,8 +7,6 @@
 
 Linkerbot is a global leader in dexterous hands on a mission to **"create everything"**, dedicated to embodied intelligence solutions for dexterous manipulation. Linkerbot has achieved full coverage of the three mainstream actuation routes — tendon-driven, linkage-driven and direct-drive — and offers foundational dexterous manipulation hardware and software products, including the Linker Hand series dexterous hands, the Linker Open TeleDex data collection system, the LinkerSkillStore skill library and the Linker Genesis foundation model.
 
-Linkerbot's products are used by leading laboratories such as Stanford, Cambridge, Tsinghua University and Peking University, as well as companies including Midea and Foxconn. The company received First Prize in both the Industrial Ecosystem and Scenario Application categories at the 2025 Zhongguancun Embodied Intelligence Robot Application Competition, was awarded the title of "2026 China Unicorn Enterprise", and was selected for Forbes "Asia 100 To Watch 2025", The Information "50 Most Promising Startups 2025" and other prestigious lists. With a full-industry-chain footprint spanning underlying materials, product design, technology R&D and commercial production, Linkerbot is expanding dexterous hands into flexible manufacturing, embodied retail, logistics sorting, household services, kitchen cooking, band performances, medical and elderly care — empowering embodied innovation across industries.
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/Linkerbot-Evolabs-org/.github/main/profile/assets/banner.webp" width="100%" alt="Clever hands create everything — Linkerbot">
 </p>
